@@ -1,0 +1,39 @@
+# ── Dataset files (too large for GitHub) ──────────────────
+Fake.csv
+True.csv
+*.csv
+
+# ── Python cache ───────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# ── Virtual environments ────────────────────────────────────
+venv/
+env/
+.env/
+.venv/
+
+# ── Jupyter Notebook checkpoints ───────────────────────────
+.ipynb_checkpoints/
+
+# ── OS files ───────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── IDE / Editor ───────────────────────────────────────────
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# ── Trained model files (optional — uncomment to ignore) ───
+# *.pkl
+# *.joblib
+# *.h5
+
+# ── Logs ───────────────────────────────────────────────────
+*.log
